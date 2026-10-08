@@ -79,5 +79,5 @@ email: 'a.aminii@outlook.com'
 highlight_name: true
 ---
 
-Final-year Ph.D. researcher in Physics at the University of Manchester, with a strong background in mathematical modelling, numerical simulation, statistical analysis, and scientific computing. I have focused my twenties on academic and research training, with the intention of transitioning into industry and gaining practical experience in my thirties. I am now looking to apply my quantitative and analytical skills to financial markets and quantitative research.
+PhD researcher with a strong background in scientific research, data analysis, computational modelling, and problem-solving. Experienced in working with complex datasets, developing computational tools, and communicating technical ideas clearly. I enjoy learning new technologies, tackling challenging problems, and applying analytical and programming skills to real-world challenges
 {style="text-align: justify;"}
